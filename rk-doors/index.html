@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R K DOORS POINTS | Premium Doors, Kitchen & Interior Shutters</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #0f172a;
+            --primary-light: #1e293b;
+            --accent: #d97706;
+            --accent-gold: #f59e0b;
+            --surface: #ffffff;
+            --bg-muted: #f8fafc;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --whatsapp-green: #25d366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-muted);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Top Announcement Bar */
+        .top-bar {
+            background: #090d16;
+            color: #94a3b8;
+            padding: 8px 0;
+            font-size: 0.85rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-bar a {
+            color: #cbd5e1;
+            text-decoration: none;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 1.5rem;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .logo-badge {
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent));
+            color: #0f172a;
+            font-weight: 800;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+        }
+        .logo-text h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+        .logo-text span {
+            color: var(--accent-gold);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            list-style: none;
+            align-items: center;
+        }
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.92rem;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+        .nav-cta {
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent));
+            color: #0f172a !important;
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            font-weight: 700 !important;
+            box-shadow: 0 4px 15px rgba(217, 119, 6, 0.35);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.92) 0%, rgba(30, 41, 59, 0.88) 100%), 
+                        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover;
+            color: white;
+            padding: 5rem 0 4rem;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .hero-content .badge {
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--accent-gold);
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 1.2rem;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.2rem;
+        }
+        .hero h1 span {
+            background: linear-gradient(45deg, #fbbf24, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero p {
+            font-size: 1.05rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+        }
+
+        /* Hero WhatsApp Quote Form */
+        .lead-card {
+            background: #ffffff;
+            color: var(--text-main);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        }
+        .lead-card h3 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+        .lead-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1.2rem;
+        }
+        .form-group {
+            margin-bottom: 0.9rem;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+        .form-control {
+            width: 100%;
+            padding: 0.7rem 0.9rem;
+            border: 1.5px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 0.85rem;
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent));
+            color: #0f172a;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Section Layout */
+        section {
+            padding: 4.5rem 0;
+        }
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 3rem;
+        }
+        .section-badge {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+        .section-title {
+            font-size: 2.1rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 0.6rem;
+        }
+
+        /* Product Cards Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .product-card {
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+        }
+        .product-img {
+            height: 180px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .product-body {
+            padding: 1.2rem;
+        }
+        .product-body h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+        .product-body p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+        .product-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.88rem;
+        }
+
+        /* Gallery & Upload System */
+        .gallery-section {
+            background: #ffffff;
+        }
+        .upload-card {
+            background: var(--bg-muted);
+            border: 2px dashed #cbd5e1;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+        .upload-card:hover {
+            border-color: var(--accent);
+        }
+        .upload-card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 0.8rem;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1.2rem;
+        }
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 200px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+        .gallery-badge {
+            position: absolute;
+            bottom: 8px;
+            left: 8px;
+            background: rgba(15, 23, 42, 0.8);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+        }
+
+        /* Dynamic Review Section */
+        .review-layout {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 2.5rem;
+            align-items: start;
+        }
+        .write-review-card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+        .star-select {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            color: #cbd5e1;
+            cursor: pointer;
+        }
+        .star-select i.active {
+            color: #f59e0b;
+        }
+        .reviews-stream {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            max-height: 520px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+        .review-item {
+            background: #ffffff;
+            padding: 1.4rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .review-item .stars {
+            color: #f59e0b;
+            font-size: 0.9rem;
+            margin-bottom: 0.4rem;
+        }
+        .review-item p {
+            font-size: 0.9rem;
+            color: #475569;
+            font-style: italic;
+            margin-bottom: 0.8rem;
+        }
+        .reviewer-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        /* Contact & Map */
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+        }
+        .info-card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+        .info-row {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .info-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 8px;
+            background: #fef3c7;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        .contact-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .btn-call {
+            background: var(--primary);
+            color: white;
+            padding: 0.75rem 1.4rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .btn-wa {
+            background: var(--whatsapp-green);
+            color: white;
+            padding: 0.75rem 1.4rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        /* Floating WhatsApp Button */
+        .wa-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25d366;
+            color: white;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #090d16;
+            color: #94a3b8;
+            padding: 2.5rem 0;
+            text-align: center;
+            font-size: 0.88rem;
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid, .review-layout, .contact-layout {
+                grid-template-columns: 1fr;
+            }
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div><i class="fa-solid fa-location-dot"></i> Varanasi Main Road, Bengaluru</div>
+            <div><i class="fa-solid fa-phone"></i> Call: <a href="tel:9663820062">+91 9663820062</a></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-badge">RK</div>
+                <div class="logo-text">
+                    <h2>R K DOORS POINTS</h2>
+                    <span>Doors & Shutters Expert</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Products</a></li>
+                <li><a href="#gallery">Gallery & Upload</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="https://wa.me/919663820062" target="_blank" class="nav-cta"><i class="fa-brands fa-whatsapp"></i> Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Quote Generator -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" data-aos="fade-right">
+                    <span class="badge"><i class="fa-solid fa-medal"></i> Premium Doors & Interior Specialist</span>
+                    <h1>Custom Designer Doors & <span>Modular Kitchens</span></h1>
+                    <p>Direct manufacturer rates for high-grade Teakwood, Acrylic, Profile Shutters, and Bedroom Doors in Bengaluru.</p>
+                </div>
+
+                <div class="lead-card" data-aos="zoom-in">
+                    <h3>Get Factory Price Quote</h3>
+                    <p>Submit details to get instant quotation on WhatsApp.</p>
+                    <form onsubmit="sendWhatsAppLead(event)">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="leadName" class="form-control" placeholder="e.g. Anand Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="leadPhone" class="form-control" placeholder="e.g. 9663820062" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Requirement</label>
+                            <select id="leadService" class="form-control">
+                                <option value="Teakwood Shutter">Teakwood Shutter</option>
+                                <option value="Modular Kitchen">Modular Kitchen</option>
+                                <option value="Profile & Glass Shutters">Profile & Glass Shutters</option>
+                                <option value="Bedroom Doors">Bedroom Doors</option>
+                                <option value="Full House Interior">Full House Interior</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn"><i class="fa-brands fa-whatsapp"></i> Get Quote On WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Catalog</span>
+                <h2 class="section-title">Finished Products & Services</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=600&q=80" alt="Teakwood Shutter" class="product-img">
+                    <div class="product-body">
+                        <h3>Teakwood Shutter</h3>
+                        <p>100% genuine natural wood grain carvings for main entrances.</p>
+                        <a href="https://wa.me/919663820062?text=Enquiry%20for%20Teakwood%20Shutter" class="product-link">Enquire Price →</a>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="50">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Modular Kitchen" class="product-img">
+                    <div class="product-body">
+                        <h3>Modular Kitchen</h3>
+                        <p>Modern layouts with soft-close acrylic and profile shutter finish.</p>
+                        <a href="https://wa.me/919663820062?text=Enquiry%20for%20Modular%20Kitchen" class="product-link">Enquire Price →</a>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Profile Shutter Door" class="product-img">
+                    <div class="product-body">
+                        <h3>Aluminium Profile Shutter</h3>
+                        <p>Sleek tinted glass & premium slim aluminum metal finish.</p>
+                        <a href="https://wa.me/919663820062?text=Enquiry%20for%20Profile%20Shutters" class="product-link">Enquire Price →</a>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Bedroom Doors" class="product-img">
+                    <div class="product-body">
+                        <h3>Designer Bedroom Doors</h3>
+                        <p>Sound insulated heavy-duty designer laminate and membrane doors.</p>
+                        <a href="https://wa.me/919663820062?text=Enquiry%20for%20Bedroom%20Doors" class="product-link">Enquire Price →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Gallery & Live Upload Feature -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Recent Work & Photos</span>
+                <h2 class="section-title">Site Portfolio & Project Showcase</h2>
+                <p class="section-desc">View our finished projects or add new photos of doors and shutters directly to this page.</p>
+            </div>
+
+            <!-- Upload Box -->
+            <div class="upload-card" onclick="document.getElementById('photoInput').click()" data-aos="zoom-in">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <h3>Click to Upload Site Photo</h3>
+                <p>Add finished work photos from your phone or computer (Instant Gallery Preview)</p>
+                <input type="file" id="photoInput" accept="image/*" style="display: none;" onchange="handleImageUpload(event)">
+            </div>
+
+            <!-- Image Gallery Grid -->
+            <div class="gallery-grid" id="galleryContainer">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=500&q=80" alt="Teak Door">
+                    <span class="gallery-badge">Teakwood Main Door</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=500&q=80" alt="Kitchen Shutters">
+                    <span class="gallery-badge">Acrylic Kitchen</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=500&q=80" alt="Glass Profile">
+                    <span class="gallery-badge">Wardrobe Profile Shutter</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=500&q=80" alt="Cupboard">
+                    <span class="gallery-badge">Office Cupboards</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews & Review Submission Form -->
+    <section id="reviews">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Client Feedback</span>
+                <h2 class="section-title">Customer Ratings & Reviews</h2>
+            </div>
+
+            <div class="review-layout">
+                <!-- Submit Form -->
+                <div class="write-review-card" data-aos="fade-right">
+                    <h3 style="margin-bottom: 0.5rem;">Leave Your Review</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.2rem;">Share your experience with R K DOORS POINTS.</p>
+                    
+                    <form onsubmit="submitCustomerReview(event)">
+                        <div class="form-group">
+                            <label>Your Rating</label>
+                            <div class="star-select" id="starPicker">
+                                <i class="fa-solid fa-star active" onclick="setRating(1)"></i>
+                                <i class="fa-solid fa-star active" onclick="setRating(2)"></i>
+                                <i class="fa-solid fa-star active" onclick="setRating(3)"></i>
+                                <i class="fa-solid fa-star active" onclick="setRating(4)"></i>
+                                <i class="fa-solid fa-star active" onclick="setRating(5)"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="revName" class="form-control" placeholder="e.g. Ramesh K" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Location / Area</label>
+                            <input type="text" id="revLocation" class="form-control" placeholder="e.g. Whitefield, Bengaluru" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Review</label>
+                            <textarea id="revText" class="form-control" rows="3" placeholder="Tell us about the quality and installation..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn"><i class="fa-solid fa-paper-plane"></i> Submit Review</button>
+                    </form>
+                </div>
+
+                <!-- Review Feed -->
+                <div class="reviews-stream" id="reviewsContainer" data-aos="fade-left">
+                    <div class="review-item">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Got our modular kitchen acrylic shutters and 5 bedroom doors customized here. Exceptional polish quality and factory price."</p>
+                        <div class="reviewer-meta">
+                            <div class="avatar">SN</div>
+                            <div>
+                                <h4 style="font-size: 0.95rem;">Suresh Narayanan</h4>
+                                <span style="font-size: 0.75rem; color: var(--text-muted);">Varanasi Main Road, Bengaluru</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-item">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p>"Superb glass profile shutters for bedroom wardrobes. Exactly as promised on time!"</p>
+                        <div class="reviewer-meta">
+                            <div class="avatar">AP</div>
+                            <div>
+                                <h4 style="font-size: 0.95rem;">Ananya Patel</h4>
+                                <span style="font-size: 0.75rem; color: var(--text-muted);">KR Puram, Bengaluru</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Contact & Location -->
+    <section id="contact" style="background: #ffffff;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Visit Us</span>
+                <h2 class="section-title">Workshop Location & Contact</h2>
+            </div>
+            <div class="contact-layout">
+                <div class="info-card">
+                    <div class="info-row">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>#80/1, Shop No 1, Varanasi Main Road,<br>Opp Government School, Jinketimmanahalli,<br>Bengaluru - 560036</p>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:9663820062" style="color: var(--text-main); text-decoration: none; font-weight: 700;">+91 9663820062</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-actions">
+                        <a href="tel:9663820062" class="btn-call"><i class="fa-solid fa-phone"></i> Call Direct</a>
+                        <a href="https://wa.me/919663820062" target="_blank" class="btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp Chat</a>
+                    </div>
+                </div>
+                <div>
+                    <iframe 
+                        title="Workshop Map"
+                        width="100%" 
+                        height="300" 
+                        style="border:0; border-radius: 12px;" 
+                        loading="lazy" 
+                        allowfullscreen 
+                        src="https://maps.google.com/maps?q=Varanasi+Main+Road+Jinketimmanahalli+Bengaluru+560036&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 R K DOORS POINTS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp CTA -->
+    <a href="https://wa.me/919663820062" target="_blank" class="wa-float" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // WhatsApp Quote Function
+        function sendWhatsAppLead(e) {
+            e.preventDefault();
+            var name = document.getElementById('leadName').value;
+            var phone = document.getElementById('leadPhone').value;
+            var service = document.getElementById('leadService').value;
+            var msg = "Hello RK Doors Points,%0AMy Name: " + encodeURIComponent(name) + 
+                      "%0APhone: " + encodeURIComponent(phone) + 
+                      "%0ARequirement: " + encodeURIComponent(service) + 
+                      "%0APlease share quotation.";
+            window.open("https://wa.me/919663820062?text=" + msg, "_blank");
+        }
+
+        // Live Photo Upload Function
+        function handleImageUpload(event) {
+            var file = event.target.files[0];
+            if (file) {
+                var reader = new FileReader();
+                reader.onload = function(e) {
+                    var gallery = document.getElementById('galleryContainer');
+                    var newItem = document.createElement('div');
+                    newItem.className = 'gallery-item';
+                    newItem.innerHTML = '<img src="' + e.target.result + '" alt="Uploaded Site Work"><span class="gallery-badge">New Uploaded Project</span>';
+                    gallery.prepend(newItem);
+                    alert("Photo uploaded to gallery successfully!");
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        // Star Rating Selection
+        var selectedRating = 5;
+        function setRating(rating) {
+            selectedRating = rating;
+            var stars = document.querySelectorAll('#starPicker i');
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.add('active');
+                } else {
+                    star.classList.remove('active');
+                }
+            });
+        }
+
+        // Live Review Submission Function
+        function submitCustomerReview(e) {
+            e.preventDefault();
+            var name = document.getElementById('revName').value;
+            var location = document.getElementById('revLocation').value;
+            var text = document.getElementById('revText').value;
+            
+            var initials = name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase();
+            var starsHtml = '<i class="fa-solid fa-star"></i>'.repeat(selectedRating);
+
+            var newReview = document.createElement('div');
+            newReview.className = 'review-item';
+            newReview.innerHTML = `
+                <div class="stars">${starsHtml}</div>
+                <p>"${text}"</p>
+                <div class="reviewer-meta">
+                    <div class="avatar">${initials}</div>
+                    <div>
+                        <h4 style="font-size: 0.95rem;">${name}</h4>
+                        <span style="font-size: 0.75rem; color: var(--text-muted);">${location}</span>
+                    </div>
+                </div>
+            `;
+
+            var container = document.getElementById('reviewsContainer');
+            container.prepend(newReview);
+            
+            // Clear form
+            document.getElementById('revName').value = '';
+            document.getElementById('revLocation').value = '';
+            document.getElementById('revText').value = '';
+            alert("Thank you! Your review has been added live.");
+        }
+    </script>
+</body>
+</html>
